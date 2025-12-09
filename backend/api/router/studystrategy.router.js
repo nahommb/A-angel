@@ -1,0 +1,10 @@
+const express=require("express");
+const { store, show, update, destroy, showForSingleCourse } = require("../controller/studystrategy.controller");
+// const { store, show, update, destroy } = require("../controller/studystrategy.controller");
+const router=express.Router();
+router.post("/",store);
+router.get("/",show);
+router.get("/suggestedstrategy/:id",showForSingleCourse);
+router.put("/:id",update);
+router.delete("/:id",destroy);
+module.exports=router;
